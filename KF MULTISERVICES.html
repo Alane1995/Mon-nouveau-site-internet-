@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KF-MULTI SERVICES | Électricité & Climatisation à Abidjan</title>
+
+    <meta name="description" content="KF-MULTI SERVICES TECHNIQUES - Expert en électricité bâtiment, climatisation, dépannage rapide et installation TV à Abidjan, Côte d'Ivoire. Devis gratuit sous 24h.">
+    <meta name="keywords" content="électricité Abidjan, climatisation Côte d'Ivoire, installation caméra, dépannage électrique, fibre optique, Kouadio Alane">
+    <meta name="author" content="Kouadio Alane">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #00d2ff;
+            --primary-dark: #0099cc;
+            --dark: #002244;
+            --light: #ffffff;
+            --bg: #f8fafc;
+            --text: #334155;
+            --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #001f3f, #003366);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            clip-path: ellipse(150% 100% at 50% 0%); /* Petit effet design */
+        }
+
+        .logo {
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            margin-top: 10px;
+            font-size: 1.2rem;
+            color: var(--primary);
+            font-weight: 500;
+        }
+
+        .contact-top {
+            margin-top: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* WHATSAPP FLOAT */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            transition: transform 0.3s ease;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1) rotate(10deg);
+        }
+
+        /* SECTION */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--dark);
+            font-size: 2.2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--primary);
+            margin: 10px auto;
+            border-radius: 2px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-12px);
+            border-color: var(--primary);
+        }
+
+        .card i {
+            font-size: 45px;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .card h3 { margin-bottom: 15px; color: var(--dark); }
+
+        /* FORMULAIRE */
+        .quote {
+            background: var(--dark);
+            color: white;
+            padding: 50px;
+            border-radius: 25px;
+            margin-top: 80px;
+            box-shadow: 0 20px 40px rgba(0, 31, 63, 0.3);
+        }
+
+        form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        input, select, textarea {
+            padding: 15px;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            width: 100%;
+            background: rgba(255,255,255,0.05);
+            color: white;
+            font-size: 1rem;
+        }
+
+        input::placeholder, textarea::placeholder { color: #ccc; }
+
+        select option { color: black; }
+
+        textarea { grid-column: span 2; height: 120px; resize: none; }
+
+        button {
+            grid-column: span 2;
+            padding: 18px;
+            background: var(--primary);
+            color: var(--dark);
+            border: none;
+            border-radius: 8px;
+            font-weight: 800;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+
+        button:hover {
+            background: white;
+            transform: translateY(-2px);
+        }
+
+        /* FOOTER */
+        footer {
+            background: #00152b;
+            color: #8899aa;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 80px;
+        }
+
+        footer b { color: white; }
+
+        @media(max-width:768px){
+            form { grid-template-columns: 1fr; }
+            textarea, button { grid-column: span 1; }
+            .logo { font-size: 2rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">KF-MULTI SERVICES</div>
+    <p class="subtitle">Électricité • Climatisation • Sécurité • Fibre</p>
+    <div class="contact-top">
+        <p><i class="fab fa-whatsapp"></i> +225 07 58 52 80 40</p>
+        <p><i class="fa fa-envelope"></i> kkfalane@gmail.com</p>
+    </div>
+</header>
+
+<a href="https://wa.me/2250758528040" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactez-nous sur WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<main class="container">
+    <h2 class="section-title">Nos expertises</h2>
+
+    <div class="services">
+        <div class="card">
+            <i class="fa-solid fa-bolt-lightning"></i>
+            <h3>Électricité</h3>
+            <p>Installation bâtiment, mise aux normes et dépannage urgent 24h/7j.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-snowflake"></i>
+            <h3>Climatisation</h3>
+            <p>Pose, recharge de gaz et entretien complet pour votre confort.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Sécurité</h3>
+            <p>Caméras de surveillance (CCTV) et systèmes d'alarme connectés.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-tower-broadcast"></i>
+            <h3>Fibre & TV</h3>
+            <p>Installation IPTV, raccordement fibre et supports TV muraux.</p>
+        </div>
+    </div>
+
+    <div class="quote" id="devis">
+        <h2 style="text-align:center; margin-bottom:30px;">Demander un devis gratuit</h2>
+
+        <form id="devisForm">
+            <input type="text" id="nom" placeholder="Votre nom complet" required>
+            <input type="tel" id="telephone" placeholder="N° de téléphone" required>
+
+            <select id="service" required>
+                <option value="">Quel service ?</option>
+                <option value="Électricité">Électricité</option>
+                <option value="Climatisation">Climatisation</option>
+                <option value="Sécurité/Caméra">Sécurité / Caméra</option>
+                <option value="TV/Fibre">TV / Fibre</option>
+                <option value="Autre">Autre besoin</option>
+            </select>
+
+            <input type="text" id="lieu" placeholder="Quartier (ex: Cocody, Angré...)">
+
+            <textarea id="message" placeholder="Détails de votre projet..." required></textarea>
+
+            <button type="submit">Envoyer la demande via WhatsApp</button>
+        </form>
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 <b>KF-MULTI SERVICES TECHNIQUES</b> – Abidjan, CI</p>
+    <p style="font-size: 0.8rem; margin-top: 10px;">Réalisé par Kouadio Alane • Qualité • Rapidité • Professionnalisme</p>
+</footer>
+
+<script>
+document.getElementById("devisForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    // Récupération des valeurs
+    const nom = document.getElementById("nom").value;
+    const tel = document.getElementById("telephone").value;
+    const service = document.getElementById("service").value;
+    const lieu = document.getElementById("lieu").value || "Non précisé";
+    const message = document.getElementById("message").value;
+
+    // Construction du message WhatsApp
+    const texte = `Bonjour KF-MULTI SERVICES,%0A%0A` +
+                  `*DEMANDE DE DEVIS*%0A` +
+                  `--------------------------%0A` +
+                  `*Nom:* %0A` +
+                  `*Tel:* %0A` +
+                  `*Service:* %0A` +
+                  `*Lieu:* %0A` +
+                  `*Projet:* `;
+
+    // Numéro WhatsApp (format international sans le +)
+    const numero = "2250758528040";
+    
+    // Ouverture de WhatsApp
+    window.open(`https://wa.me/?text=`, '_blank');
+});
+</script>
+
+</body>
+</html>
