@@ -1,0 +1,22 @@
+name: CI — Validation HTML
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installation du validateur
+        run: pip install html5validator
+
+      - name: Validation de index.html
+        run: html5validator index.html --log INFO --ignore "backdrop-filter" "aspect-ratio" "linear-gradient"

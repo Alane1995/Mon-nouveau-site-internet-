@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>OPTIMUS.CORPORATION by KF-MULTISERVICESTECHNIQUE — Devis & Installations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+:root {
+--bg-dark: #0b1120;
+--bg-card: #131c31;
+--bg-card-hover: #192540;
+--primary: #0ea5e9;       /* Bleu électrique / Froid */
+--primary-dark: #0284c7;
+--accent: #f59e0b;        /* Ambre / Énergie */
+--text-main: #f8fafc;
+--text-muted: #94a3b8;
+--border: rgba(255, 255, 255, 0.08);
+--radius: 16px;
+--transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ================= NAVBAR ================= */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(11, 17, 32, 0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.nav-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 82px;
+  gap: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.logo-img {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.logo-main {
+  font-size: 1.08rem;
+  font-weight: 800;
+}
+
+.logo-main span {
+  color: var(--primary);
+}
+
+.logo-sub {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.4px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.nav-links a:hover {
+  color: var(--text-main);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 22px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.94rem;
+  cursor: pointer;
+  transition: var(--transition);
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: #fff;
+  box-shadow: 0 8px 25px rgba(14, 165, 233, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(14, 165, 233, 0.45);
+}
+
+.btn-outline {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--primary);
+}
+
+.btn-whatsapp {
+  background: #22c55e;
+  color: #fff;
+  box-shadow: 0 8px 25px rgba(34, 197, 94, 0.25);
+}
+
+.btn-whatsapp:hover {
+  background: #16a34a;
+  transform: translateY(-2px);
+}
+
+.mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--text-main);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* ================= HERO ================= */
+.hero {
+  padding: 155px 0 95px;
+  position: relative;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(14, 165, 233, 0.14), transparent 40%),
+    radial-gradient(circle at 85% 70%, rgba(245, 158, 11, 0.12), transparent 40%);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 50px;
+  background: rgba(14, 165, 233, 0.12);
+  border: 1px solid rgba(14, 165, 233, 0.28);
+  color: var(--primary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.hero-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.hero-brand .logo-img-large {
+  height: 90px;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(2.1rem, 4.3vw, 3.4rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -1px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+  font-size: 1.08rem;
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  max-width: 620px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 42px;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding-top: 26px;
+  border-top: 1px solid var(--border);
+}
+
+.stat-item h3 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.stat-item p {
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.hero-card {
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+  border: 1px solid var(--border);
+  aspect-ratio: 16 / 9;
+}
+
+.hero-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ================= SECTIONS GENERAL ================= */
+section {
+  padding: 92px 0;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 58px;
+}
+
+.section-tag {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.section-header h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.55rem);
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.section-header p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+/* ================= PRESTATIONS / DEVIS ================= */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.service-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  background: var(--bg-card-hover);
+  border-color: rgba(14, 165, 233, 0.45);
+}
+
+.service-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.service-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.55rem;
+}
+
+.service-tag-pill {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+.service-card h3 {
+  font-size: 1.32rem;
+  margin-bottom: 10px;
+}
+
+.service-card > div > p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.service-features {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.service-features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+.service-features i {
+  color: var(--primary);
+  font-size: 0.85rem;
+}
+
+.service-link {
+  font-weight: 600;
+  font-size: 0.94rem;
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: var(--transition);
+}
+
+.service-link:hover {
+  gap: 12px;
+}
+
+/* ================= WHY US ================= */
+.why-us {
+  background: rgba(255, 255, 255, 0.015);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.feature-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 22px;
+  text-align: center;
+}
+
+.feature-box i {
+  font-size: 2rem;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.feature-box h4 {
+  font-size: 1.08rem;
+  margin-bottom: 8px;
+}
+
+.feature-box p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* ================= CONTACT / DEVIS ================= */
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 44px;
+}
+
+.contact-info h3 {
+  font-size: 1.75rem;
+  margin-bottom: 14px;
+}
+
+.contact-info > p {
+  color: var(--text-muted);
+  margin-bottom: 28px;
+}
+
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.info-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: rgba(14, 165, 233, 0.12);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+}
+
+.info-item span {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.info-item strong {
+  font-size: 0.98rem;
+  overflow-wrap: break-word;
+}
+
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group.full {
+  grid-column: span 2;
+}
+
+.form-group label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: var(--bg-dark);
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--primary);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 40px 0;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+footer p + p {
+  margin-top: 8px;
+  font-size: 0.84rem;
+}
+
+/* ================= FLOATING WHATSAPP ================= */
+.float-wa {
+  position: fixed;
+  bottom: 26px;
+  right: 26px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #22c55e;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  box-shadow: 0 10px 25px rgba(34, 197, 94, 0.4);
+  z-index: 999;
+  transition: var(--transition);
+}
+
+.float-wa:hover {
+  transform: scale(1.08);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1050px) {
+  .nav-links {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero-grid,
+  .contact-wrapper,
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 820px) {
+  .nav-links {
+    position: fixed;
+    top: 82px;
+    left: 0;
+    width: 100%;
+    background: var(--bg-card);
+    flex-direction: column;
+    padding: 28px;
+    gap: 20px;
+    border-bottom: 1px solid var(--border);
+    transform: translateY(-160%);
+    transition: var(--transition);
+  }
+
+  .nav-links.active {
+    transform: translateY(0);
+  }
+
+  .mobile-toggle {
+    display: block;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    grid-template-columns: 1fr;
+  }
+
+  .form-group.full {
+    grid-column: span 1;
+  }
+
+  .contact-wrapper {
+    padding: 26px;
+  }
+}
+
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+<div class="container nav-wrapper">
+<a href="#" class="logo">
+<!-- Logo officiel image_1.png -->
+<img src="image_1.png" alt="OPTIMUS.CORPORATION by KF-MULTISERVICESTECHNIQUE" class="logo-img">
+<div class="logo-text">
+<div class="logo-main">OPTIMUS.<span>CORPORATION</span></div>
+<div class="logo-sub">by KF-MULTISERVICESTECHNIQUE</div>
+</div>
+</a>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="#accueil">Accueil</a>
+    <a href="#prestations">Prestations & Devis</a>
+    <a href="#avantages">Engagements</a>
+    <a href="#contact">Demander un Devis</a>
+    <a href="https://wa.me/2250758528040?text=Bonjour%20OPTIMUS.CORPORATION%20by%20KF-MULTISERVICESTECHNIQUE%2C%20je%20souhaite%20un%20devis." target="_blank" class="btn btn-primary">
+      <i class="fa-brands fa-whatsapp"></i> Devis WhatsApp
+    </a>
+  </nav>
+
+  <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+</div>
+
+
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="accueil">
+<div class="container hero-grid">
+<div>
+<div class="badge">
+<i class="fa-solid fa-file-signature"></i>
+OPTIMUS.CORPORATION by KF-MULTISERVICESTECHNIQUE
+</div>
+
+    <!-- Logo de marque central -->
+    <div class="hero-brand">
+      <img src="image_1.png" alt="OPTIMUS.CORPORATION" class="logo-img-large">
+    </div>
+
+    <h1>Devis & Installations en <span>Électricité, Froid Climatisation & Électronique</span></h1>
+    <p>
+      Obtenez votre devis d'installation électrique en bâtiment, votre devis d'installation en froid
+      climatisation, votre devis d'installation en électronique catégorie radio-télévision ou une étude
+      complète adaptée à votre projet. Nous vous aidons à accomplir plus de choses !
+    </p>
+
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">
+        <i class="fa-solid fa-file-invoice"></i> Faire une demande de devis
+      </a>
+      <a href="https://wa.me/2250758528040?text=Bonjour%20OPTIMUS.CORPORATION%2C%20je%20souhaite%20obtenir%20un%20devis." target="_blank" class="btn btn-whatsapp">
+        <i class="fa-brands fa-whatsapp"></i> +225 07 58 52 80 40
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <h3>4 Formules</h3>
+        <p>Devis sur mesure & ciblés</p>
+      </div>
+      <div class="stat-item">
+        <h3>3 Métiers</h3>
+        <p>Électricité, Froid & TV/Radio</p>
+      </div>
+      <div class="stat-item">
+        <h3>Clair & Rapide</h3>
+        <p>Réponse via WhatsApp & Mail</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Grande illustration photo de l'entreprise (image_2.png) -->
+  <div class="hero-card">
+    <img src="image_2.png" alt="OPTIMUS.CORPORATION Activités">
+  </div>
+</div>
+
+
+</section>
+
+<!-- PRESTATIONS & DEVIS SECTION -->
+<section id="prestations">
+<div class="container">
+<div class="section-header">
+<span class="section-tag">Nos Prestations de Services</span>
+<h2>Des devis précis pour chaque type d'installation</h2>
+<p>Sélectionnez la prestation qui correspond à votre besoin pour préparer votre demande de devis en un clic.</p>
+</div>
+
+  <div class="services-grid">
+    <!-- Prestation 1 : Devis -->
+    <div class="service-card">
+      <div>
+        <div class="service-top">
+          <div class="service-icon" style="background: rgba(34, 197, 94, 0.15); color: #4ade80;"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+          <span class="service-tag-pill">Prestation Devis</span>
+        </div>
+        <h3>Devis Général</h3>
+        <p>Estimation claire et structurée pour vos projets d'installation, d'entretien ou de dépannage.</p>
+        <ul class="service-features">
+          <li><i class="fa-solid fa-check"></i> Étude technique selon votre besoin réel</li>
+          <li><i class="fa-solid fa-check"></i> Détail des prestations et matériels prévus</li>
+          <li><i class="fa-solid fa-check"></i> Devis ponctuel ou projet multi-équipements</li>
+          <li><i class="fa-solid fa-check"></i> Envoi rapide par WhatsApp ou e-mail</li>
+        </ul>
+      </div>
+      <a href="#contact" class="service-link" onclick="selectDevis('Devis')">
+        Demander un devis <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+
+    <!-- Prestation 2 : Devis d'installation électrique en bâtiment -->
+    <div class="service-card">
+      <div>
+        <div class="service-top">
+          <div class="service-icon" style="background: rgba(245, 158, 11, 0.15); color: var(--accent);"><i class="fa-solid fa-bolt-lightning"></i></div>
+          <span class="service-tag-pill">Électricité Bâtiment</span>
+        </div>
+        <h3>Devis d'installation électrique en bâtiment</h3>
+        <p>Chiffrage complet pour l'installation électrique de maisons, bureaux, commerces et bâtiments.</p>
+        <ul class="service-features">
+          <li><i class="fa-solid fa-check"></i> Installation électrique neuve ou rénovation</li>
+          <li><i class="fa-solid fa-check"></i> Coffrets, disjoncteurs, câblage et répartition</li>
+          <li><i class="fa-solid fa-check"></i> Points lumineux, prises et mise à la terre</li>
+          <li><i class="fa-solid fa-check"></i> Sécurisation et mise en conformité des circuits</li>
+        </ul>
+      </div>
+      <a href="#contact" class="service-link" onclick="selectDevis('Devis d\'installation électrique en bâtiment')">
+        Demander ce devis d'installation <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+
+    <!-- Prestation 3 : Devis d'installation en froid climatisation -->
+    <div class="service-card">
+      <div>
+        <div class="service-top">
+          <div class="service-icon" style="background: rgba(14, 165, 233, 0.15); color: var(--primary);"><i class="fa-solid fa-snowflake"></i></div>
+          <span class="service-tag-pill">Froid Climatisation</span>
+        </div>
+        <h3>Devis d'installation en froid climatisation</h3>
+        <p>Proposition chiffrée pour la pose et la mise en service de vos équipements de froid et climatisation.</p>
+        <ul class="service-features">
+          <li><i class="fa-solid fa-check"></i> Pose de climatiseurs et systèmes de froid</li>
+          <li><i class="fa-solid fa-check"></i> Dimensionnement adapté à la surface et à l'usage</li>
+          <li><i class="fa-solid fa-check"></i> Liaisons, supports, raccordements et essais</li>
+          <li><i class="fa-solid fa-check"></i> Conseils d'entretien et de mise en service</li>
+        </ul>
+      </div>
+      <a href="#contact" class="service-link" onclick="selectDevis('Devis d\'installation en froid climatisation')">
+        Demander ce devis d'installation <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+
+    <!-- Prestation 4 : Devis d'installation en électronique catégorie radio-télévision -->
+    <div class="service-card">
+      <div>
+        <div class="service-top">
+          <div class="service-icon" style="background: rgba(168, 85, 247, 0.15); color: #c084fc;"><i class="fa-solid fa-tv"></i></div>
+          <span class="service-tag-pill">Électronique Radio-Télévision</span>
+        </div>
+        <h3>Devis d'installation en électronique (Radio-Télévision)</h3>
+        <p>Devis dédié à l'installation et au raccordement de vos équipements électroniques radio-télévision.</p>
+        <ul class="service-features">
+          <li><i class="fa-solid fa-check"></i> Installation et fixation de téléviseurs et écrans</li>
+          <li><i class="fa-solid fa-check"></i> Raccordement systèmes radio, audio et réception</li>
+          <li><i class="fa-solid fa-check"></i> Câblage propre, réglages et tests de fonctionnement</li>
+          <li><i class="fa-solid fa-check"></i> Accompagnement particuliers et professionnels</li>
+        </ul>
+      </div>
+      <a href="#contact" class="service-link" onclick="selectDevis('Devis d\'installation en électronique catégorie radio-télévision')">
+        Demander ce devis d'installation <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</div>
+
+
+</section>
+
+<!-- WHY US -->
+<section class="why-us" id="avantages">
+<div class="container">
+<div class="section-header">
+<span class="section-tag">Nos Engagements</span>
+<h2>Pourquoi choisir OPTIMUS.CORPORATION ?</h2>
+</div>
+
+  <div class="features-grid">
+    <div class="feature-box">
+      <i class="fa-solid fa-file-circle-check"></i>
+      <h4>Devis adaptés</h4>
+      <p>Chaque demande est étudiée selon la nature exacte de l'installation et les contraintes du site.</p>
+    </div>
+
+    <div class="feature-box">
+      <i class="fa-solid fa-screwdriver-wrench"></i>
+      <h4>Expertise 3 pôles</h4>
+      <p>Électricité bâtiment, froid climatisation et électronique radio-télévision réunis au même endroit.</p>
+    </div>
+
+    <div class="feature-box">
+      <i class="fa-solid fa-comments"></i>
+      <h4>Contact direct</h4>
+      <p>Échange rapide sur WhatsApp au +225 07 58 52 80 40 ou par e-mail pour vos dossiers complets.</p>
+    </div>
+
+    <div class="feature-box">
+      <i class="fa-solid fa-shield-halved"></i>
+      <h4>Rigueur & sécurité</h4>
+      <p>Des installations soignées, fonctionnelles et réalisées dans le respect des règles techniques.</p>
+    </div>
+  </div>
+</div>
+
+
+</section>
+
+<!-- CONTACT / DEMANDE DE DEVIS -->
+<section id="contact">
+<div class="container">
+<div class="contact-wrapper">
+<div class="contact-info">
+<span class="section-tag">Demande de Devis</span>
+<h3>Recevez votre devis avec OPTIMUS.CORPORATION</h3>
+<p>
+Remplissez le formulaire pour transmettre votre demande de devis directement sur notre WhatsApp
+ou ouvrez votre messagerie e-mail avec les informations déjà préparées.
+</p>
+
+      <div class="info-list">
+        <div class="info-item">
+          <div class="info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <div>
+            <span>Numéro WhatsApp uniquement</span>
+            <strong>+225 07 58 52 80 40</strong>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <span>Adresse E-mail</span>
+            <strong><a href="mailto:optimus.corporation4@gmail.com">optimus.corporation4@gmail.com</a></strong>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon"><i class="fa-solid fa-building"></i></div>
+          <div>
+            <span>Entreprise</span>
+            <strong>OPTIMUS.CORPORATION by KF-MULTISERVICESTECHNIQUE</strong>
+          </div>
+        </div>
+      </div>
+
+      <a href="https://wa.me/2250758528040?text=Bonjour%20OPTIMUS.CORPORATION%20by%20KF-MULTISERVICESTECHNIQUE%2C%20je%20souhaite%20obtenir%20un%20devis." target="_blank" class="btn btn-whatsapp">
+        <i class="fa-brands fa-whatsapp"></i> Discuter sur WhatsApp
+      </a>
+    </div>
+
+    <form class="contact-form" id="devisForm">
+      <div class="form-group">
+        <label for="name">Nom complet *</label>
+        <input type="text" id="name" placeholder="Votre nom et prénom" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Votre numéro de contact *</label>
+        <input type="tel" id="phone" placeholder="Ex: 07 00 00 00 00" required>
+      </div>
+
+      <div class="form-group full">
+        <label for="prestation">Type de devis / prestation *</label>
+        <select id="prestation" required>
+          <option value="" selected disabled hidden>Choisissez un type de devis</option>
+          <option value="Devis">Devis</option>
+          <option value="Devis d'installation électrique en bâtiment">Devis d'installation électrique en bâtiment</option>
+          <option value="Devis d'installation en froid climatisation">Devis d'installation en froid climatisation</option>
+          <option value="Devis d'installation en électronique catégorie radio-télévision">Devis d'installation en électronique catégorie radio-télévision</option>
+        </select>
+      </div>
+
+      <div class="form-group full">
+        <label for="location">Localisation / Quartier</label>
+        <input type="text" id="location" placeholder="Ex: Abidjan, commune / quartier">
+      </div>
+
+      <div class="form-group full">
+        <label for="message">Détails de votre projet ou installation *</label>
+        <textarea id="message" rows="4" placeholder="Précisez vos équipements, pièces/surfaces concernées, délais souhaités..." required></textarea>
+      </div>
+
+      <div class="form-group full">
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" style="flex: 1; min-width: 220px;">
+            <i class="fa-brands fa-whatsapp"></i> Envoyer sur WhatsApp
+          </button>
+          <button type="button" id="sendEmailBtn" class="btn btn-outline" style="flex: 1; min-width: 200px;">
+            <i class="fa-solid fa-envelope"></i> Envoyer par E-mail
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+<p> <span id="year"></span> <strong>OPTIMUS.CORPORATION by KF-MULTISERVICESTECHNIQUE</strong> — Tous droits réservés.</p>
+<p>WhatsApp : +225 07 58 52 80 40 • E-mail : optimus.corporation4@gmail.com</p>
+</div>
+</footer>
+
+<!-- BOUTON FLOTTANT WHATSAPP -->
+<a href="https://wa.me/2250758528040?text=Bonjour%20OPTIMUS.CORPORATION%20by%20KF-MULTISERVICESTECHNIQUE%2C%20je%20souhaite%20un%20devis." target="_blank" class="float-wa" aria-label="Demander un devis sur WhatsApp">
+<i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- JAVASCRIPT -->
+<script>
+// Année automatique
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Menu mobile
+const mobileToggle = document.getElementById('mobileToggle');
+const navLinks = document.getElementById('navLinks');
+
+mobileToggle.addEventListener('click', () => {
+  navLinks.classList.toggle('active');
+});
+
+// Fermer le menu mobile après clic
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('active');
+  });
+});
+
+// Pré-sélectionner le type de devis depuis les cartes
+function selectDevis(prestationName) {
+  const select = document.getElementById('prestation');
+  select.value = prestationName;
+}
+
+function getFormData() {
+  return {
+    name: document.getElementById('name').value.trim(),
+    phone: document.getElementById('phone').value.trim(),
+    prestation: document.getElementById('prestation').value,
+    location: document.getElementById('location').value.trim() || "Non précisé",
+    message: document.getElementById('message').value.trim()
+  };
+}
+
+// Envoi de la demande de devis sur WhatsApp
+document.getElementById('devisForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const whatsappNumber = "2250758528040";
+  const data = getFormData();
+
+  const text =
+    `Bonjour *OPTIMUS.CORPORATION by KF-MULTISERVICESTECHNIQUE*, voici une demande de devis :%0A%0A` +
+    `👤 *Nom :* ${encodeURIComponent(data.name)}%0A` +
+    `📞 *Contact client :* ${encodeURIComponent(data.phone)}%0A` +
+    `📋 *Prestation :* ${encodeURIComponent(data.prestation)}%0A` +
+    `📍 *Lieu :* ${encodeURIComponent(data.location)}%0A` +
+    `📝 *Détails :* ${encodeURIComponent(data.message)}`;
+
+  window.open(`https://wa.me/${whatsappNumber}?text=${text}`, '_blank');
+});
+
+// Envoi de la demande de devis par E-mail
+document.getElementById('sendEmailBtn').addEventListener('click', function() {
+  const form = document.getElementById('devisForm');
+  if (!form.reportValidity()) return;
+
+  const data = getFormData();
+  const subject = encodeURIComponent(`Demande : ${data.prestation} - ${data.name}`);
+  const body = encodeURIComponent(
+    `Bonjour OPTIMUS.CORPORATION by KF-MULTISERVICESTECHNIQUE,\n\n` +
+    `Nom : ${data.name}\n` +
+    `Contact : ${data.phone}\n` +
+    `Prestation : ${data.prestation}\n` +
+    `Lieu : ${data.location}\n\n` +
+    `Détails :\n${data.message}`
+  );
+
+  window.location.href = `mailto:optimus.corporation4@gmail.com?subject=${subject}&body=${body}`;
+});
+
+
+</script>
+</body>
+</html>
